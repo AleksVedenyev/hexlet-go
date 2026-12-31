@@ -1,4 +1,4 @@
-module github.com/AleksVedenyev/hexlet-go
+module github.com/AleksVedenyev/hexlet-go/v2
 
 go 1.27.5
 
